@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-Score,CV F1 (5-fold)
+Logistic Regression,0.79,0.7798,0.8252,0.8019,0.7921
+Naive Bayes,0.745,0.6884,0.9223,0.7884,0.7862
+XGBoost,0.77,0.7568,0.8155,0.785,0.7623
+Random Forest,0.765,0.7642,0.7864,0.7751,0.7773
